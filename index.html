@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,12 +10,12 @@
   <meta name="keywords" content="DevNexus, programming, software engineering, AI, machine learning, cybersecurity, DSA, coding, interview preparation, computer science, Zia ul Islam">
   <meta name="author" content="Zia ul Islam, Founder of DevNexus">
   <meta name="theme-color" content="#05070f">
-  <link rel="canonical" href="https://zia-ul-islam231.github.io/">
+  <link rel="canonical" href="https://devnexus.github.io/">
 
   <meta property="og:title" content="DevNexus 💻 — Where Developers Grow">
   <meta property="og:description" content="Learn today. Build tomorrow. Grow together.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://zia-ul-islam231.github.io/">
+  <meta property="og:url" content="https://devnexus.github.io/">
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
@@ -49,7 +48,7 @@
     }
 
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
     body {
       background: var(--bg);
       color: var(--text);
@@ -590,561 +589,9 @@
       .reveal { opacity: 1; transform: none; }
       #network { display: none; }
     }
-  </style>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "DevNexus",
-    "url": "https://zia-ul-islam231.github.io/",
-    "email": "devnexus.network@gmail.com",
-    "slogan": "Where Developers Grow",
-    "description": "A technology learning community for developers, students and tech enthusiasts.",
-    "founder": { "@type": "Person", "name": "Zia ul Islam" },
-    "sameAs": ["https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40"]
-  }
-  </script>
-</head>
-
-<body>
-  <div class="progress" id="progress"></div>
-  <div class="aurora" aria-hidden="true"></div>
-  <div class="grid-bg" aria-hidden="true"></div>
-  <canvas id="network" aria-hidden="true"></canvas>
-
-  <div class="page">
-
-  <!-- ================= NAV ================= -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a class="brand" href="#home" aria-label="DevNexus home">
-        <span class="brand-mark">&lt;/&gt;</span>
-        <span>Dev<b>Nexus</b></span>
-      </a>
-
-      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#topics">Explore</a>
-        <a href="#journey">Journey</a>
-        <a href="#mission">Mission</a>
-        <a href="#founder">Founder</a>
-        <a href="#contact">Contact</a>
-        <a class="btn btn-primary mobile-only" href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">Join Community ↗</a>
-      </nav>
-
-      <a class="btn btn-primary btn-sm nav-cta" href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">Join Community ↗</a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
-    </div>
-  </header>
-
-  <main>
-    <!-- ================= HERO ================= -->
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div>
-          <div class="badge reveal"><span class="dot">LIVE</span> Your technology learning community 🌐</div>
-
-          <h1 class="reveal d1">
-            Where Developers<br>
-            <span class="grad-text">Grow. 🚀</span>
-            <span class="typed-line" aria-live="polite"><span id="typed"></span><span class="caret"></span></span>
-          </h1>
-
-          <p class="hero-desc reveal d2">
-            DevNexus is a community for developers, students, aspiring software engineers,
-            and tech enthusiasts. Sharpen your problem-solving, build practical skills,
-            and stay ahead in the world of technology.
-          </p>
-
-          <div class="hero-actions reveal d3">
-            <a class="btn btn-primary" href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">🚀 Join DevNexus — Free</a>
-            <a class="btn btn-ghost" href="#topics">Explore What We Share ↓</a>
-          </div>
-
-          <div class="hero-motto reveal d3">
-            <span>Learn today</span><span>Build tomorrow</span><span>Grow together</span>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal d2">
-          <div class="float-chip one">🧠 Daily DSA Challenge</div>
-          <div class="code-window">
-            <div class="cw-bar"><i></i><i></i><i></i><span>devnexus.py</span></div>
-<div class="cw-body"><span class="ln">1</span><span class="c"># Welcome to DevNexus 💻</span>
-<span class="ln">2</span><span class="k">class</span> <span class="f">Developer</span>:
-<span class="ln">3</span>    <span class="k">def</span> <span class="f">__init__</span>(<span class="p">self</span>, name):
-<span class="ln">4</span>        <span class="p">self</span>.name = name
-<span class="ln">5</span>        <span class="p">self</span>.skills = []
-<span class="ln">6</span>
-<span class="ln">7</span>    <span class="k">def</span> <span class="f">grow</span>(<span class="p">self</span>):
-<span class="ln">8</span>        <span class="k">for</span> topic <span class="k">in</span> [<span class="s">"DSA"</span>, <span class="s">"AI"</span>, <span class="s">"Security"</span>]:
-<span class="ln">9</span>            <span class="p">self</span>.skills.<span class="f">append</span>(topic)
-<span class="ln">10</span>        <span class="k">return</span> <span class="s">"Learn → Build → Grow 🚀"</span>
-<span class="ln">11</span>
-<span class="ln">12</span>you = <span class="f">Developer</span>(<span class="s">"You"</span>)
-<span class="ln">13</span><span class="f">print</span>(you.<span class="f">grow</span>())</div>
-            <div class="cw-out">$ Learn → Build → Grow 🚀</div>
-          </div>
-          <div class="float-chip two">🤖 AI &amp; ML Insights</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= MARQUEE ================= -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Programming</span><span>Artificial Intelligence</span><span>Machine Learning</span><span>Cybersecurity</span><span>Data Structures</span><span>Algorithms</span><span>Interview Prep</span><span>Tech News</span><span>Competitions</span><span>Career Guidance</span>
-        <span>Programming</span><span>Artificial Intelligence</span><span>Machine Learning</span><span>Cybersecurity</span><span>Data Structures</span><span>Algorithms</span><span>Interview Prep</span><span>Tech News</span><span>Competitions</span><span>Career Guidance</span>
-      </div>
-    </div>
-
-    <!-- ================= TOPICS ================= -->
-    <section id="topics">
-      <div class="container">
-        <div class="sec-head reveal">
-          <div class="eyebrow">📚 What you'll find</div>
-          <h2>Explore the world of <span class="grad-text">technology</span></h2>
-          <p>Knowledge, practice and inspiration to help you become a sharper problem solver and a better developer.</p>
-        </div>
-
-        <div class="bento">
-          <article class="tile wide reveal">
-            <span class="num">01</span>
-            <div class="tile-icon">💻</div>
-            <h3>Programming &amp; Software Engineering</h3>
-            <p>Core programming concepts, clean code, software design and real engineering practices.</p>
-            <div class="tags"><span>Python</span><span>C++</span><span>JavaScript</span><span>Git</span></div>
-          </article>
-
-          <article class="tile wide reveal d1">
-            <span class="num">02</span>
-            <div class="tile-icon">🤖</div>
-            <h3>AI &amp; Machine Learning</h3>
-            <p>Artificial intelligence, machine learning, and the emerging technologies shaping the future.</p>
-            <div class="tags"><span>Neural Nets</span><span>LLMs</span><span>Data Science</span></div>
-          </article>
-
-          <article class="tile reveal">
-            <span class="num">03</span>
-            <div class="tile-icon">🔐</div>
-            <h3>Cybersecurity &amp; Computer Science</h3>
-            <p>Digital security fundamentals and the core ideas of computer science.</p>
-          </article>
-
-          <article class="tile reveal d1">
-            <span class="num">04</span>
-            <div class="tile-icon">🧠</div>
-            <h3>Data Structures &amp; Algorithms</h3>
-            <p>Algorithmic thinking and efficient problem-solving techniques.</p>
-          </article>
-
-          <article class="tile reveal d2">
-            <span class="num">05</span>
-            <div class="tile-icon">⚡</div>
-            <h3>DSA &amp; Problem-Solving Challenges</h3>
-            <p>Hands-on coding problems to train your mind every day.</p>
-          </article>
-
-          <article class="tile reveal">
-            <span class="num">06</span>
-            <div class="tile-icon">🧩</div>
-            <h3>Logical Reasoning &amp; Brain Teasers</h3>
-            <p>Puzzles and logic challenges that build sharp, engineer-style thinking.</p>
-          </article>
-
-          <article class="tile reveal d1">
-            <span class="num">07</span>
-            <div class="tile-icon">🎯</div>
-            <h3>Coding &amp; Interview Preparation</h3>
-            <p>Practice questions and resources to walk into technical interviews ready.</p>
-          </article>
-
-          <article class="tile reveal d2">
-            <span class="num">08</span>
-            <div class="tile-icon">📰</div>
-            <h3>Tech News, Resources &amp; Career Guidance</h3>
-            <p>Updates, trends, learning materials and advice to guide your career.</p>
-          </article>
-
-          <article class="tile wide reveal">
-            <span class="num">09</span>
-            <div class="tile-icon">🏆</div>
-            <h3>Tech Competitions, Events &amp; Challenges</h3>
-            <p>Discover hackathons, contests and events where you can test your skills and grow.</p>
-            <div class="tags"><span>Hackathons</span><span>Contests</span><span>Events</span></div>
-          </article>
-
-          <article class="tile wide reveal d1">
-            <span class="num">10</span>
-            <div class="tile-icon">🤝</div>
-            <h3>A Community That Grows Together</h3>
-            <p>Learn alongside students and developers who share your drive to improve every day.</p>
-            <div class="tags"><span>Collaboration</span><span>Consistency</span><span>Growth</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= JOURNEY ================= -->
-    <section id="journey">
-      <div class="container">
-        <div class="sec-head center reveal">
-          <div class="eyebrow">Your path</div>
-          <h2>Three steps. <span class="grad-text">Endless growth.</span></h2>
-          <p>Every great developer follows the same loop. DevNexus helps you keep it running.</p>
-        </div>
-
-        <div class="journey">
-          <div class="step reveal">
-            <div class="step-orb">📖</div>
-            <small>STEP 01</small>
-            <h3>Learn today</h3>
-            <p>Build strong technical foundations with concepts, resources and daily insights.</p>
-          </div>
-          <div class="step reveal d1">
-            <div class="step-orb">🛠️</div>
-            <small>STEP 02</small>
-            <h3>Build tomorrow</h3>
-            <p>Turn knowledge into skill through challenges, projects and real problem solving.</p>
-          </div>
-          <div class="step reveal d2">
-            <div class="step-orb">🌱</div>
-            <small>STEP 03</small>
-            <h3>Grow together</h3>
-            <p>Stay consistent, collaborate with others, and level up as a community.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= MISSION ================= -->
-    <section id="mission">
-      <div class="container">
-        <div class="mission reveal">
-          <div class="eyebrow">🎯 Our mission</div>
-          <blockquote>
-            To help people build <em class="grad-text">strong technical foundations</em>, think like engineers,
-            solve real-world problems, and grow through consistent learning, practice, and collaboration.
-          </blockquote>
-          <div class="pillars">
-            <span>📖 Learning</span><span>💪 Practice</span><span>🤝 Collaboration</span><span>🚀 Growth</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= FOUNDER ================= -->
-    <section id="founder">
-      <div class="container">
-        <div class="sec-head center reveal">
-          <div class="eyebrow">The vision</div>
-          <h2>Meet the <span class="grad-text">Founder</span></h2>
-        </div>
-
-        <div class="founder reveal">
-          <div class="avatar-wrap"><div class="avatar"><span class="grad-text">ZI</span></div></div>
-          <div>
-            <span class="role">Founder · DevNexus</span>
-            <h3>Zia ul Islam</h3>
-            <p>
-              Building a learning community where students, developers and technology enthusiasts
-              can explore knowledge, strengthen their skills, and grow together — one challenge,
-              one concept, and one step at a time.
-            </p>
-            <div class="sig">// "Learn today. Build tomorrow. Grow together."</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CONTACT ================= -->
-    <section id="contact">
-      <div class="container">
-        <div class="cta reveal">
-          <div class="eyebrow">Join us</div>
-          <h2>Be part of <span class="grad-text">DevNexus</span></h2>
-          <p>Connect with the community, explore technology and keep growing every single day.</p>
-
-          <div class="cta-actions">
-            <a class="btn btn-primary" href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">💬 Join WhatsApp Channel ↗</a>
-            <a class="btn btn-ghost" href="mailto:devnexus.network@gmail.com">✉ Email DevNexus</a>
-          </div>
-
-          <div class="email-box">
-            <a href="mailto:devnexus.network@gmail.com" id="emailText">devnexus.network@gmail.com</a>
-            <button class="copy-btn" id="copyBtn" type="button">Copy</button>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ================= FOOTER ================= -->
-  <footer>
-    <div class="container">
-      <div class="foot">
-        <div>
-          <a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>Dev<b>Nexus</b> 💻</span></a>
-          <p>Where Developers Grow. 🚀 Founded by Zia ul Islam.</p>
-        </div>
-        <nav class="foot-links" aria-label="Footer navigation">
-          <a href="#topics">Explore</a>
-          <a href="#journey">Journey</a>
-          <a href="#mission">Mission</a>
-          <a href="#founder">Founder</a>
-          <a href="mailto:devnexus.network@gmail.com">Email</a>
-          <a href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">WhatsApp ↗</a>
-        </nav>
-      </div>
-      <div class="foot-bottom">
-        <span>© <span id="year">2026</span> DevNexus. All rights reserved.</span>
-        <span class="mono">Learn today. Build tomorrow. Grow together.</span>
-      </div>
-    </div>
-  </footer>
-
-  </div>
-
-  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
-
-  <script>
-    (function () {
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      // Year
-      document.getElementById('year').textContent = new Date().getFullYear();
-
-      // Navbar, progress bar, back-to-top
-      const nav = document.getElementById('navbar');
-      const bar = document.getElementById('progress');
-      const toTop = document.getElementById('toTop');
-      function onScroll() {
-        const y = window.scrollY;
-        nav.classList.toggle('scrolled', y > 10);
-        toTop.classList.toggle('show', y > 600);
-        const h = document.documentElement.scrollHeight - innerHeight;
-        bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
-      }
-      addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
-      toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
-
-      // Mobile menu
-      const toggle = document.getElementById('menuToggle');
-      toggle.addEventListener('click', () => {
-        const open = document.body.classList.toggle('menu-open');
-        toggle.setAttribute('aria-expanded', open);
-        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-      });
-      document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => {
-        document.body.classList.remove('menu-open');
-        toggle.setAttribute('aria-expanded', 'false');
-      }));
-
-      // Active nav link
-      const links = [...document.querySelectorAll('#navLinks a[href^="#"]')];
-      const secObs = new IntersectionObserver(entries => {
-        entries.forEach(e => {
-          if (e.isIntersecting) {
-            links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
-          }
-        });
-      }, { rootMargin: '-45% 0px -50% 0px' });
-      document.querySelectorAll('main section[id]').forEach(s => secObs.observe(s));
-
-      // Reveal on scroll
-      const revObs = new IntersectionObserver(entries => {
-        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); } });
-      }, { threshold: .12 });
-      document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
-
-      // Spotlight on tiles
-      document.querySelectorAll('.tile').forEach(t => {
-        t.addEventListener('pointermove', e => {
-          const r = t.getBoundingClientRect();
-          t.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-          t.style.setProperty('--my', (e.clientY - r.top) + 'px');
-        });
-      });
-
-      // Typing effect
-      const phrases = [
-        '> learning AI & machine learning...',
-        '> solving today\'s DSA challenge...',
-        '> preparing for coding interviews...',
-        '> exploring cybersecurity...',
-        '> building the future, together.'
-      ];
-      const typedEl = document.getElementById('typed');
-      if (reduce) { typedEl.textContent = phrases[phrases.length - 1]; }
-      else {
-        let p = 0, i = 0, del = false;
-        (function type() {
-          const txt = phrases[p];
-          typedEl.textContent = txt.slice(0, i);
-          if (!del && i < txt.length) { i++; setTimeout(type, 55); }
-          else if (!del) { del = true; setTimeout(type, 1600); }
-          else if (i > 0) { i--; setTimeout(type, 25); }
-          else { del = false; p = (p + 1) % phrases.length; setTimeout(type, 300); }
-        })();
-      }
-
-      // Copy email
-      const copyBtn = document.getElementById('copyBtn');
-      copyBtn.addEventListener('click', async () => {
-        const email = 'devnexus.network@gmail.com';
-        try { await navigator.clipboard.writeText(email); }
-        catch (e) {
-          const ta = document.createElement('textarea'); ta.value = email; document.body.appendChild(ta);
-          ta.select(); try { document.execCommand('copy'); } catch (_) {} ta.remove();
-        }
-        copyBtn.textContent = 'Copied ✓'; copyBtn.classList.add('done');
-        setTimeout(() => { copyBtn.textContent = 'Copy'; copyBtn.classList.remove('done'); }, 1800);
-      });
-
-      // Particle network background (the "nexus")
-      if (reduce) return;
-      const c = document.getElementById('network');
-      const ctx = c.getContext('2d');
-      let w, h, dpr, nodes = [];
-      const mouse = { x: -9999, y: -9999 };
-      function resize() {
-        dpr = Math.min(devicePixelRatio || 1, 2);
-        w = c.width = innerWidth * dpr; h = c.height = innerHeight * dpr;
-        const count = Math.min(90, Math.floor((innerWidth * innerHeight) / 16000));
-        nodes = Array.from({ length: count }, () => ({
-          x: Math.random() * w, y: Math.random() * h,
-          vx: (Math.random() - .5) * .35 * dpr, vy: (Math.random() - .5) * .35 * dpr,
-          r: (Math.random() * 1.4 + .6) * dpr
-        }));
-      }
-      addEventListener('resize', resize);
-      addEventListener('pointermove', e => { mouse.x = e.clientX * dpr; mouse.y = e.clientY * dpr; });
-      addEventListener('pointerleave', () => { mouse.x = mouse.y = -9999; });
-      resize();
-      const maxD = 140;
-      function frame() {
-        ctx.clearRect(0, 0, w, h);
-        const md = maxD * dpr;
-        for (let i = 0; i < nodes.length; i++) {
-          const a = nodes[i];
-          a.x += a.vx; a.y += a.vy;
-          if (a.x < 0 || a.x > w) a.vx *= -1;
-          if (a.y < 0 || a.y > h) a.vy *= -1;
-          for (let j = i + 1; j < nodes.length; j++) {
-            const b = nodes[j];
-            const dx = a.x - b.x, dy = a.y - b.y, d = Math.hypot(dx, dy);
-            if (d < md) {
-              ctx.strokeStyle = `rgba(110,150,255,${(1 - d / md) * .35})`;
-              ctx.lineWidth = dpr * .8;
-              ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-            }
-          }
-          const mdx = a.x - mouse.x, mdy = a.y - mouse.y, mdist = Math.hypot(mdx, mdy);
-          if (mdist < md * 1.4) {
-            ctx.strokeStyle = `rgba(62,224,255,${(1 - mdist / (md * 1.4)) * .6})`;
-            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
-          }
-          ctx.fillStyle = 'rgba(170,200,255,.9)';
-          ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
-        }
-        requestAnimationFrame(frame);
-      }
-      frame();
-    })();
-  </script> 
   
-<!-- ================= DEVNEXUS TEAM SECTION ================= -->
 
-<section class="devnexus-team" id="our-team">
-
-  <div class="team-container">
-
-    <div class="team-heading">
-      <span class="team-tag">MEET OUR PEOPLE</span>
-      <h2>Meet the People Behind <span>DevNexus</span></h2>
-      <p>
-        We are pleased to introduce our official DevNexus
-        Leadership Team and Regional Ambassadors!
-      </p>
-    </div>
-
-    <!-- LEADERSHIP TEAM -->
-    <div class="team-category">
-      <div class="category-heading">
-        <span class="category-icon">✦</span>
-        <h3>Leadership &amp; Core Team</h3>
-      </div>
-
-      <div class="team-grid leadership-grid">
-
-        <article class="team-card leader-card">
-          <div class="member-avatar">DH</div>
-          <div class="member-info">
-            <span class="member-label">CORE TEAM</span>
-            <h4>Daniyal Haider</h4>
-            <p>Community Outreach &amp; Coordination Representative</p>
-          </div>
-          <div class="card-decoration"></div>
-        </article>
-
-      </div>
-    </div>
-
-    <!-- REGIONAL AMBASSADORS -->
-    <div class="team-category">
-      <div class="category-heading">
-        <span class="category-icon">🌍</span>
-        <h3>Regional Ambassadors</h3>
-      </div>
-
-      <div class="team-grid">
-
-        <article class="team-card">
-          <div class="member-avatar">MH</div>
-          <div class="member-info">
-            <span class="member-label">KPK REGION</span>
-            <h4>Muhammad Hazza</h4>
-            <p>KPK Regional Ambassador</p>
-          </div>
-          <div class="card-decoration"></div>
-        </article>
-
-        <article class="team-card">
-          <div class="member-avatar">IY</div>
-          <div class="member-info">
-            <span class="member-label">PUNJAB REGION</span>
-            <h4>Iqra Yasmeen</h4>
-            <p>Punjab Regional Ambassador</p>
-          </div>
-          <div class="card-decoration"></div>
-        </article>
-
-        <article class="team-card">
-          <div class="member-avatar">FI</div>
-          <div class="member-info">
-            <span class="member-label">KPK REGION</span>
-            <h4>Fiza Iqbal</h4>
-            <p>KPK Regional Ambassador</p>
-          </div>
-          <div class="card-decoration"></div>
-        </article>
-
-      </div>
-    </div>
-
-    <div class="team-footer">
-      <h3>Together, We Build the Future.</h3>
-      <p>One vision. One team. Endless possibilities.</p>
-      <span>DevNexus 💻 | Where Developers Grow. 🚀</span>
-    </div>
-
-  </div>
-</section>
-
-<style>
+    /* DevNexus Leadership & Regional Ambassadors */
 /* ================= TEAM SECTION DESIGN ================= */
 
 .devnexus-team {
@@ -1395,9 +842,564 @@
     transition: none;
   }
 }
-</style>
 
-<!-- ================= END DEVNEXUS TEAM SECTION ================= -->
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "DevNexus",
+    "url": "https://devnexus.github.io/",
+    "email": "devnexus.network@gmail.com",
+    "slogan": "Where Developers Grow",
+    "description": "A technology learning community for developers, students and tech enthusiasts.",
+    "founder": { "@type": "Person", "name": "Zia ul Islam" },
+    "sameAs": ["https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40"]
+  }
+  </script>
+</head>
+
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <canvas id="network" aria-hidden="true"></canvas>
+
+  <div class="page">
+
+  <!-- ================= NAV ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="DevNexus home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Dev<b>Nexus</b></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#topics">Explore</a>
+        <a href="#journey">Journey</a>
+        <a href="#mission">Mission</a>
+        <a href="#our-team">Our Team</a>
+        <a href="#founder">Founder</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary mobile-only" href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">Join Community ↗</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm nav-cta" href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">Join Community ↗</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge reveal"><span class="dot">LIVE</span> Your technology learning community 🌐</div>
+
+          <h1 class="reveal d1">
+            Where Developers<br>
+            <span class="grad-text">Grow. 🚀</span>
+            <span class="typed-line" aria-live="polite"><span id="typed"></span><span class="caret"></span></span>
+          </h1>
+
+          <p class="hero-desc reveal d2">
+            DevNexus is a community for developers, students, aspiring software engineers,
+            and tech enthusiasts. Sharpen your problem-solving, build practical skills,
+            and stay ahead in the world of technology.
+          </p>
+
+          <div class="hero-actions reveal d3">
+            <a class="btn btn-primary" href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">🚀 Join DevNexus — Free</a>
+            <a class="btn btn-ghost" href="#topics">Explore What We Share ↓</a>
+          </div>
+
+          <div class="hero-motto reveal d3">
+            <span>Learn today</span><span>Build tomorrow</span><span>Grow together</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal d2">
+          <div class="float-chip one">🧠 Daily DSA Challenge</div>
+          <div class="code-window">
+            <div class="cw-bar"><i></i><i></i><i></i><span>devnexus.py</span></div>
+<div class="cw-body"><span class="ln">1</span><span class="c"># Welcome to DevNexus 💻</span>
+<span class="ln">2</span><span class="k">class</span> <span class="f">Developer</span>:
+<span class="ln">3</span>    <span class="k">def</span> <span class="f">__init__</span>(<span class="p">self</span>, name):
+<span class="ln">4</span>        <span class="p">self</span>.name = name
+<span class="ln">5</span>        <span class="p">self</span>.skills = []
+<span class="ln">6</span>
+<span class="ln">7</span>    <span class="k">def</span> <span class="f">grow</span>(<span class="p">self</span>):
+<span class="ln">8</span>        <span class="k">for</span> topic <span class="k">in</span> [<span class="s">"DSA"</span>, <span class="s">"AI"</span>, <span class="s">"Security"</span>]:
+<span class="ln">9</span>            <span class="p">self</span>.skills.<span class="f">append</span>(topic)
+<span class="ln">10</span>        <span class="k">return</span> <span class="s">"Learn → Build → Grow 🚀"</span>
+<span class="ln">11</span>
+<span class="ln">12</span>you = <span class="f">Developer</span>(<span class="s">"You"</span>)
+<span class="ln">13</span><span class="f">print</span>(you.<span class="f">grow</span>())</div>
+            <div class="cw-out">$ Learn → Build → Grow 🚀</div>
+          </div>
+          <div class="float-chip two">🤖 AI &amp; ML Insights</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Programming</span><span>Artificial Intelligence</span><span>Machine Learning</span><span>Cybersecurity</span><span>Data Structures</span><span>Algorithms</span><span>Interview Prep</span><span>Tech News</span><span>Competitions</span><span>Career Guidance</span>
+        <span>Programming</span><span>Artificial Intelligence</span><span>Machine Learning</span><span>Cybersecurity</span><span>Data Structures</span><span>Algorithms</span><span>Interview Prep</span><span>Tech News</span><span>Competitions</span><span>Career Guidance</span>
+      </div>
+    </div>
+
+    <!-- ================= TOPICS ================= -->
+    <section id="topics">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="eyebrow">📚 What you'll find</div>
+          <h2>Explore the world of <span class="grad-text">technology</span></h2>
+          <p>Knowledge, practice and inspiration to help you become a sharper problem solver and a better developer.</p>
+        </div>
+
+        <div class="bento">
+          <article class="tile wide reveal">
+            <span class="num">01</span>
+            <div class="tile-icon">💻</div>
+            <h3>Programming &amp; Software Engineering</h3>
+            <p>Core programming concepts, clean code, software design and real engineering practices.</p>
+            <div class="tags"><span>Python</span><span>C++</span><span>JavaScript</span><span>Git</span></div>
+          </article>
+
+          <article class="tile wide reveal d1">
+            <span class="num">02</span>
+            <div class="tile-icon">🤖</div>
+            <h3>AI &amp; Machine Learning</h3>
+            <p>Artificial intelligence, machine learning, and the emerging technologies shaping the future.</p>
+            <div class="tags"><span>Neural Nets</span><span>LLMs</span><span>Data Science</span></div>
+          </article>
+
+          <article class="tile reveal">
+            <span class="num">03</span>
+            <div class="tile-icon">🔐</div>
+            <h3>Cybersecurity &amp; Computer Science</h3>
+            <p>Digital security fundamentals and the core ideas of computer science.</p>
+          </article>
+
+          <article class="tile reveal d1">
+            <span class="num">04</span>
+            <div class="tile-icon">🧠</div>
+            <h3>Data Structures &amp; Algorithms</h3>
+            <p>Algorithmic thinking and efficient problem-solving techniques.</p>
+          </article>
+
+          <article class="tile reveal d2">
+            <span class="num">05</span>
+            <div class="tile-icon">⚡</div>
+            <h3>DSA &amp; Problem-Solving Challenges</h3>
+            <p>Hands-on coding problems to train your mind every day.</p>
+          </article>
+
+          <article class="tile reveal">
+            <span class="num">06</span>
+            <div class="tile-icon">🧩</div>
+            <h3>Logical Reasoning &amp; Brain Teasers</h3>
+            <p>Puzzles and logic challenges that build sharp, engineer-style thinking.</p>
+          </article>
+
+          <article class="tile reveal d1">
+            <span class="num">07</span>
+            <div class="tile-icon">🎯</div>
+            <h3>Coding &amp; Interview Preparation</h3>
+            <p>Practice questions and resources to walk into technical interviews ready.</p>
+          </article>
+
+          <article class="tile reveal d2">
+            <span class="num">08</span>
+            <div class="tile-icon">📰</div>
+            <h3>Tech News, Resources &amp; Career Guidance</h3>
+            <p>Updates, trends, learning materials and advice to guide your career.</p>
+          </article>
+
+          <article class="tile wide reveal">
+            <span class="num">09</span>
+            <div class="tile-icon">🏆</div>
+            <h3>Tech Competitions, Events &amp; Challenges</h3>
+            <p>Discover hackathons, contests and events where you can test your skills and grow.</p>
+            <div class="tags"><span>Hackathons</span><span>Contests</span><span>Events</span></div>
+          </article>
+
+          <article class="tile wide reveal d1">
+            <span class="num">10</span>
+            <div class="tile-icon">🤝</div>
+            <h3>A Community That Grows Together</h3>
+            <p>Learn alongside students and developers who share your drive to improve every day.</p>
+            <div class="tags"><span>Collaboration</span><span>Consistency</span><span>Growth</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section id="journey">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <div class="eyebrow">Your path</div>
+          <h2>Three steps. <span class="grad-text">Endless growth.</span></h2>
+          <p>Every great developer follows the same loop. DevNexus helps you keep it running.</p>
+        </div>
+
+        <div class="journey">
+          <div class="step reveal">
+            <div class="step-orb">📖</div>
+            <small>STEP 01</small>
+            <h3>Learn today</h3>
+            <p>Build strong technical foundations with concepts, resources and daily insights.</p>
+          </div>
+          <div class="step reveal d1">
+            <div class="step-orb">🛠️</div>
+            <small>STEP 02</small>
+            <h3>Build tomorrow</h3>
+            <p>Turn knowledge into skill through challenges, projects and real problem solving.</p>
+          </div>
+          <div class="step reveal d2">
+            <div class="step-orb">🌱</div>
+            <small>STEP 03</small>
+            <h3>Grow together</h3>
+            <p>Stay consistent, collaborate with others, and level up as a community.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MISSION ================= -->
+    <section id="mission">
+      <div class="container">
+        <div class="mission reveal">
+          <div class="eyebrow">🎯 Our mission</div>
+          <blockquote>
+            To help people build <em class="grad-text">strong technical foundations</em>, think like engineers,
+            solve real-world problems, and grow through consistent learning, practice, and collaboration.
+          </blockquote>
+          <div class="pillars">
+            <span>📖 Learning</span><span>💪 Practice</span><span>🤝 Collaboration</span><span>🚀 Growth</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DEVNEXUS TEAM SECTION ================= -->
+    
+    <section class="devnexus-team" id="our-team">
+    
+      <div class="team-container">
+    
+        <div class="team-heading">
+          <span class="team-tag">MEET OUR PEOPLE</span>
+          <h2>Meet the People Behind <span>DevNexus</span></h2>
+          <p>
+            We are pleased to introduce our official DevNexus
+            Leadership Team and Regional Ambassadors!
+          </p>
+        </div>
+    
+        <!-- LEADERSHIP TEAM -->
+        <div class="team-category">
+          <div class="category-heading">
+            <span class="category-icon">✦</span>
+            <h3>Leadership &amp; Core Team</h3>
+          </div>
+    
+          <div class="team-grid leadership-grid">
+    
+            <article class="team-card leader-card">
+              <div class="member-avatar">DH</div>
+              <div class="member-info">
+                <span class="member-label">CORE TEAM</span>
+                <h4>Daniyal Haider</h4>
+                <p>Community Outreach &amp; Coordination Representative</p>
+              </div>
+              <div class="card-decoration"></div>
+            </article>
+    
+          </div>
+        </div>
+    
+        <!-- REGIONAL AMBASSADORS -->
+        <div class="team-category">
+          <div class="category-heading">
+            <span class="category-icon">🌍</span>
+            <h3>Regional Ambassadors</h3>
+          </div>
+    
+          <div class="team-grid">
+    
+            <article class="team-card">
+              <div class="member-avatar">MH</div>
+              <div class="member-info">
+                <span class="member-label">KPK REGION</span>
+                <h4>Muhammad Hazza</h4>
+                <p>KPK Regional Ambassador</p>
+              </div>
+              <div class="card-decoration"></div>
+            </article>
+    
+            <article class="team-card">
+              <div class="member-avatar">IY</div>
+              <div class="member-info">
+                <span class="member-label">PUNJAB REGION</span>
+                <h4>Iqra Yasmeen</h4>
+                <p>Punjab Regional Ambassador</p>
+              </div>
+              <div class="card-decoration"></div>
+            </article>
+    
+            <article class="team-card">
+              <div class="member-avatar">FI</div>
+              <div class="member-info">
+                <span class="member-label">KPK REGION</span>
+                <h4>Fiza Iqbal</h4>
+                <p>KPK Regional Ambassador</p>
+              </div>
+              <div class="card-decoration"></div>
+            </article>
+    
+          </div>
+        </div>
+    
+        <div class="team-footer">
+          <h3>Together, We Build the Future.</h3>
+          <p>One vision. One team. Endless possibilities.</p>
+          <span>DevNexus 💻 | Where Developers Grow. 🚀</span>
+        </div>
+    
+      </div>
+    </section>
+
+    <!-- ================= FOUNDER ================= -->
+    <section id="founder">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <div class="eyebrow">The vision</div>
+          <h2>Meet the <span class="grad-text">Founder</span></h2>
+        </div>
+
+        <div class="founder reveal">
+          <div class="avatar-wrap"><div class="avatar"><span class="grad-text">ZI</span></div></div>
+          <div>
+            <span class="role">Founder · DevNexus</span>
+            <h3>Zia ul Islam</h3>
+            <p>
+              Building a learning community where students, developers and technology enthusiasts
+              can explore knowledge, strengthen their skills, and grow together — one challenge,
+              one concept, and one step at a time.
+            </p>
+            <div class="sig">// "Learn today. Build tomorrow. Grow together."</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="eyebrow">Join us</div>
+          <h2>Be part of <span class="grad-text">DevNexus</span></h2>
+          <p>Connect with the community, explore technology and keep growing every single day.</p>
+
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">💬 Join WhatsApp Channel ↗</a>
+            <a class="btn btn-ghost" href="mailto:devnexus.network@gmail.com">✉ Email DevNexus</a>
+          </div>
+
+          <div class="email-box">
+            <a href="mailto:devnexus.network@gmail.com" id="emailText">devnexus.network@gmail.com</a>
+            <button class="copy-btn" id="copyBtn" type="button">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div>
+          <a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>Dev<b>Nexus</b> 💻</span></a>
+          <p>Where Developers Grow. 🚀 Founded by Zia ul Islam.</p>
+        </div>
+        <nav class="foot-links" aria-label="Footer navigation">
+          <a href="#topics">Explore</a>
+          <a href="#journey">Journey</a>
+          <a href="#mission">Mission</a>
+          <a href="#our-team">Our Team</a>
+          <a href="#founder">Founder</a>
+          <a href="mailto:devnexus.network@gmail.com">Email</a>
+          <a href="https://whatsapp.com/channel/0029VbCsHUoGpLHQVR0Ayy40" target="_blank" rel="noopener">WhatsApp ↗</a>
+        </nav>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="year">2026</span> DevNexus. All rights reserved.</span>
+        <span class="mono">Learn today. Build tomorrow. Grow together.</span>
+      </div>
+    </div>
+  </footer>
+
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script>
+    (function () {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Navbar, progress bar, back-to-top
+      const nav = document.getElementById('navbar');
+      const bar = document.getElementById('progress');
+      const toTop = document.getElementById('toTop');
+      function onScroll() {
+        const y = window.scrollY;
+        nav.classList.toggle('scrolled', y > 10);
+        toTop.classList.toggle('show', y > 600);
+        const h = document.documentElement.scrollHeight - innerHeight;
+        bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+      }
+      addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+
+      // Mobile menu
+      const toggle = document.getElementById('menuToggle');
+      toggle.addEventListener('click', () => {
+        const open = document.body.classList.toggle('menu-open');
+        toggle.setAttribute('aria-expanded', open);
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+      document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => {
+        document.body.classList.remove('menu-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }));
+
+      // Active nav link
+      const links = [...document.querySelectorAll('#navLinks a[href^="#"]')];
+      const secObs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      document.querySelectorAll('main section[id]').forEach(s => secObs.observe(s));
+
+      // Reveal on scroll
+      const revObs = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); } });
+      }, { threshold: .12 });
+      document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+
+      // Spotlight on tiles
+      document.querySelectorAll('.tile').forEach(t => {
+        t.addEventListener('pointermove', e => {
+          const r = t.getBoundingClientRect();
+          t.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+          t.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
+      });
+
+      // Typing effect
+      const phrases = [
+        '> learning AI & machine learning...',
+        '> solving today\'s DSA challenge...',
+        '> preparing for coding interviews...',
+        '> exploring cybersecurity...',
+        '> building the future, together.'
+      ];
+      const typedEl = document.getElementById('typed');
+      if (reduce) { typedEl.textContent = phrases[phrases.length - 1]; }
+      else {
+        let p = 0, i = 0, del = false;
+        (function type() {
+          const txt = phrases[p];
+          typedEl.textContent = txt.slice(0, i);
+          if (!del && i < txt.length) { i++; setTimeout(type, 55); }
+          else if (!del) { del = true; setTimeout(type, 1600); }
+          else if (i > 0) { i--; setTimeout(type, 25); }
+          else { del = false; p = (p + 1) % phrases.length; setTimeout(type, 300); }
+        })();
+      }
+
+      // Copy email
+      const copyBtn = document.getElementById('copyBtn');
+      copyBtn.addEventListener('click', async () => {
+        const email = 'devnexus.network@gmail.com';
+        try { await navigator.clipboard.writeText(email); }
+        catch (e) {
+          const ta = document.createElement('textarea'); ta.value = email; document.body.appendChild(ta);
+          ta.select(); try { document.execCommand('copy'); } catch (_) {} ta.remove();
+        }
+        copyBtn.textContent = 'Copied ✓'; copyBtn.classList.add('done');
+        setTimeout(() => { copyBtn.textContent = 'Copy'; copyBtn.classList.remove('done'); }, 1800);
+      });
+
+      // Particle network background (the "nexus")
+      if (reduce) return;
+      const c = document.getElementById('network');
+      const ctx = c.getContext('2d');
+      let w, h, dpr, nodes = [];
+      const mouse = { x: -9999, y: -9999 };
+      function resize() {
+        dpr = Math.min(devicePixelRatio || 1, 2);
+        w = c.width = innerWidth * dpr; h = c.height = innerHeight * dpr;
+        const count = Math.min(90, Math.floor((innerWidth * innerHeight) / 16000));
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * w, y: Math.random() * h,
+          vx: (Math.random() - .5) * .35 * dpr, vy: (Math.random() - .5) * .35 * dpr,
+          r: (Math.random() * 1.4 + .6) * dpr
+        }));
+      }
+      addEventListener('resize', resize);
+      addEventListener('pointermove', e => { mouse.x = e.clientX * dpr; mouse.y = e.clientY * dpr; });
+      addEventListener('pointerleave', () => { mouse.x = mouse.y = -9999; });
+      resize();
+      const maxD = 140;
+      function frame() {
+        ctx.clearRect(0, 0, w, h);
+        const md = maxD * dpr;
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx; a.y += a.vy;
+          if (a.x < 0 || a.x > w) a.vx *= -1;
+          if (a.y < 0 || a.y > h) a.vy *= -1;
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dx = a.x - b.x, dy = a.y - b.y, d = Math.hypot(dx, dy);
+            if (d < md) {
+              ctx.strokeStyle = `rgba(110,150,255,${(1 - d / md) * .35})`;
+              ctx.lineWidth = dpr * .8;
+              ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+            }
+          }
+          const mdx = a.x - mouse.x, mdy = a.y - mouse.y, mdist = Math.hypot(mdx, mdy);
+          if (mdist < md * 1.4) {
+            ctx.strokeStyle = `rgba(62,224,255,${(1 - mdist / (md * 1.4)) * .6})`;
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+          }
+          ctx.fillStyle = 'rgba(170,200,255,.9)';
+          ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
+        }
+        requestAnimationFrame(frame);
+      }
+      frame();
+    })();
+  </script> 
+  
+
 
 </body>
 </html>
